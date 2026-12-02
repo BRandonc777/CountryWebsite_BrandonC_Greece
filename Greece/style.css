@@ -4,6 +4,28 @@ html, body{
    margin: 0 auto;
 }
 
+.container{
+    display:flex;
+}
+
 a{
     text-decoration: none;
+}
+
+#banner{
+    font-size: 20px;
+    padding: 15px;
+}
+
+#banner div{
+    flex: 1;
+}
+
+nav a{
+    flex: 1;
+    text-align: center;
+    background-color: #00BBFF;
+    color: aliceblue;
+    padding: 12px;
+    font-size: large;
 }

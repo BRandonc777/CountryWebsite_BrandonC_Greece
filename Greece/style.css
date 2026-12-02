@@ -21,6 +21,10 @@ a{
     flex: 1;
 }
 
+#banner #fix{
+    padding-top: 20px;
+}
+
 nav a{
     flex: 1;
     text-align: center;

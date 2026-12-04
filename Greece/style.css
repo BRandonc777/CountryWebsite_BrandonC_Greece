@@ -14,8 +14,10 @@ a{
 
 #banner{
     font-size: 20px;
-    background-color: whitesmoke;
-    color: darkslategrey;
+    background-image: url(banner.jpg);
+    background-size: cover;
+    background-position: center;
+    color: rgb(178, 224, 224);
     padding: 15px;
 }
 

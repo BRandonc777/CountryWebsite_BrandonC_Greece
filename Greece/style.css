@@ -19,6 +19,7 @@ a{
     background-position: center;
     color: rgb(178, 224, 224);
     padding: 15px;
+    text-shadow: 4px 4px rgba(0,0,0,0.2);
 }
 
 #banner div{
@@ -53,7 +54,35 @@ nav a:hover{
 
 #main{
     flex: 1;
-    padding: 10px;
     font-size: 18pt;
     font-family: 'Poppins', sans-serif;
+    margin-left: 20px;
+    margin-bottom: -25px;
+}
+
+#facts{
+    margin: 20px;
+    font-size: 12pt;
+    font-family: 'Poppins', sans-serif;
+    text-align: left;
+}
+
+img{
+    border-radius: 12px;
+    filter: drop-shadow();
+}
+
+#image1, #facts{
+    flex: 3;
+}
+
+#image1{
+    justify-content: center;
+}
+
+#footer{
+    background-color: #00BBFF;
+    color: aliceblue;
+    text-align: center;
+    padding: 4px;
 }

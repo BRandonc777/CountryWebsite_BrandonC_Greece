@@ -54,7 +54,7 @@ nav a:hover{
 
 #main{
     flex: 1;
-    font-size: 18pt;
+    font-size: 22pt;
     font-family: 'Poppins', sans-serif;
     margin-left: 20px;
     margin-bottom: -25px;
@@ -62,14 +62,15 @@ nav a:hover{
 
 #facts{
     margin: 20px;
-    font-size: 12pt;
+    font-size: 15pt;
     font-family: 'Poppins', sans-serif;
     text-align: left;
+    border: solid 2px black;
 }
 
 img{
     border-radius: 12px;
-    filter: drop-shadow();
+    filter: drop-shadow(8px 8px 7px gainsboro);
 }
 
 #image1, #facts{
@@ -78,11 +79,25 @@ img{
 
 #image1{
     justify-content: center;
+    margin-top: -40px;
+}
+
+#imgdesc{
+     color: gray;
+     font-size: 16px;
+     font-family: 'Poppins', sans-serif;
+     text-align: right;
+     margin-right: 340px;
+     margin-bottom: 20px;
 }
 
 #footer{
     background-color: #00BBFF;
     color: aliceblue;
     text-align: center;
-    padding: 4px;
+    padding: 5px;
+}
+
+span{
+    color: #00BBFF;
 }

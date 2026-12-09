@@ -60,12 +60,15 @@ nav a:hover{
     margin-bottom: -25px;
 }
 
-#facts{
+#facts ul{
     margin: 20px;
     font-size: 15pt;
     font-family: 'Poppins', sans-serif;
     text-align: left;
     border: solid 2px black;
+    border-radius: 10px;
+    padding-right: 15px;
+    padding-top: 15px;
 }
 
 img{
@@ -87,7 +90,7 @@ img{
      font-size: 16px;
      font-family: 'Poppins', sans-serif;
      text-align: right;
-     margin-right: 340px;
+     margin-right: 310px;
      margin-bottom: 20px;
 }
 
@@ -100,4 +103,16 @@ img{
 
 span{
     color: #00BBFF;
+}
+
+#geo{
+    flex: 1;
+    font-family: 'Poppins', sans-serif;
+    padding-left: 25px;
+    font-size: 18px;
+}
+
+#geo p{
+    text-indent: 40px;
+    text-align: center;
 }

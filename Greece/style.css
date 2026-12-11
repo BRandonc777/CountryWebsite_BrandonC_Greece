@@ -12,6 +12,10 @@ a{
     text-decoration: none;
 }
 
+#except{
+    text-decoration: underline;
+}
+
 #banner{
     font-size: 20px;
     background-image: url(banner.jpg);
@@ -61,7 +65,7 @@ nav a:hover{
 }
 
 #facts ul{
-    margin: 20px;
+    margin: 15px;
     font-size: 15pt;
     font-family: 'Poppins', sans-serif;
     text-align: left;
@@ -74,6 +78,7 @@ nav a:hover{
 img{
     border-radius: 12px;
     filter: drop-shadow(8px 8px 7px gainsboro);
+    margin: 12px;
 }
 
 #image1, #facts{
@@ -94,6 +99,13 @@ img{
      margin-bottom: 20px;
 }
 
+.desc{
+    color: gray;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    margin-top: -10px;
+}
+
 #footer{
     background-color: #00BBFF;
     color: aliceblue;
@@ -106,13 +118,20 @@ span{
 }
 
 #geo{
-    flex: 1;
+    display: flex;
+    text-align: center;
     font-family: 'Poppins', sans-serif;
-    padding-left: 25px;
-    font-size: 18px;
+    padding: 20px;
+    font-size: 20px;
 }
 
-#geo p{
-    text-indent: 40px;
-    text-align: center;
+.images{
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 20px;
+    border: 2px solid #00BBFF;
+    border-radius: 12px;
+    padding: 15px;
 }

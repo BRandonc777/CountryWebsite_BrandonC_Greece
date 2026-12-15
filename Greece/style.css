@@ -66,13 +66,14 @@ nav a:hover{
 
 #facts ul{
     margin: 15px;
-    font-size: 15pt;
+    font-size: 17pt;
     font-family: 'Poppins', sans-serif;
     text-align: left;
     border: solid 2px #00BBFF;
     border-radius: 10px;
     padding-right: 15px;
     padding-top: 15px;
+    margin-bottom: 125px;
 }
 
 img{
@@ -81,13 +82,14 @@ img{
     margin: 12px;
 }
 
-#image1, #facts{
-    flex: 3;
-}
 
 #image1{
-    justify-content: center;
+    flex: 1;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
     margin-top: -40px;
+    margin-bottom: 40px;
 }
 
 #imgdesc{
@@ -160,6 +162,32 @@ span{
     text-align: center;
 }
 
-#indent{
+.indent{
     text-indent: 35px;
+}
+
+#history{
+    flex: 1;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'Poppins', sans-serif;
+    border: 2px solid #00BBFF;
+    border-radius: 12px;
+    margin-left: 250px;
+    margin-right: 250px;
+    font-size: 18px;
+    padding: 15px;
+}
+
+hr{
+    width: 1650px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+#gallery{
+    flex: 1;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 25px;
 }

@@ -191,3 +191,22 @@ hr{
     justify-content: center;
     margin-bottom: 25px;
 }
+
+#gallery img{
+    border-radius: 12px;
+    filter: drop-shadow(8px 8px 7px gainsboro);
+    margin: 12px;
+    transition: 0.15s;
+}
+
+#gallery img:hover{
+    filter: drop-shadow(8px 8px 7px grey);
+    transition: 0.3s;
+}
+
+#click{
+    flex: 1;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+}
